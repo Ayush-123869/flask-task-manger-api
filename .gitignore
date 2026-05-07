@@ -1,0 +1,21 @@
+# Environments
+venv/
+.env
+.env.local
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite Databases (Never upload your actual database!)
+*.db
+*.sqlite3
+instance/
+
+# Testing
+.pytest_cache/
+
+# OS specific files
+.DS_Store
+Thumbs.db
