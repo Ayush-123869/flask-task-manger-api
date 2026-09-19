@@ -2,7 +2,7 @@
 
 A professional, robust, and scalable RESTful API built with Flask for managing tasks. This API features JWT authentication, pagination, filtering, sorting, centralized error handling, and comprehensive unit tests.
 
-## 🚀 Features
+##  Features
 - **User Authentication:** Secure user signup and login using JWT (`Flask-JWT-Extended`) and password hashing (`Flask-Bcrypt`).
 - **Task Management:** Full CRUD operations (Create, Read, Update, Delete) for tasks.
 - **Advanced Querying:** Support for filtering by completion status, pagination, and sorting by priority, due date, or creation time.
@@ -11,7 +11,7 @@ A professional, robust, and scalable RESTful API built with Flask for managing t
 - **Database Migrations:** Ready for schema changes using `Flask-Migrate`.
 - **Automated Testing:** Comprehensive unit tests built with `pytest`.
 
-## 🛠 Tech Stack
+##  Tech Stack
 - **Framework:** Python, Flask
 - **Database:** SQLite (default), SQLAlchemy ORM
 - **Authentication:** Flask-JWT-Extended, Flask-Bcrypt
@@ -52,14 +52,14 @@ A professional, robust, and scalable RESTful API built with Flask for managing t
    ```
    The API will be available at `http://127.0.0.1:5000/`.
 
-## 🧪 Running Tests
+##  Running Tests
 To run the complete test suite:
 ```bash
 pytest
 ```
 To run tests with extra detail (verbose mode), use `pytest -v`.
 
-## 🔒 Authentication Guide
+##  Authentication Guide
 
 All Task endpoints require an active JWT token. To access them:
 1. **Signup** to create a user account.
@@ -69,7 +69,7 @@ All Task endpoints require an active JWT token. To access them:
    Authorization: Bearer <your_access_token>
    ```
 
-## 📚 API Endpoints
+##  API Endpoints
 
 ### 1. Authentication Endpoints
 
